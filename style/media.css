@@ -37,4 +37,41 @@
     align-items: center;
     flex-direction: column;
   }
+
+  .greetingTitle {
+    margin-top: 20px;
+  }
+
+  /* about */
+
+  .aboutTitle {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+
+  .aboutDescr {
+    font-size: 20px;
+  }
+
+  /* projects */
+
+  .projectsWrapper {
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  /* Skills */
+
+  .skillsWrapper {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .skillsLeft {
+    width: 100%;
+  }
+
+  .skillsRight {
+    width: 100%;
+  }
 }
