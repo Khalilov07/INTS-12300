@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    padding-top: 57px;
+    background: #EEEFF1;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto; /* чтобы выставить container в центр */
+}
+
+.headerNav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.headerLinks {
+    gap: 42px;
+    display: flex;
+    list-style: none; /* убирает точки у списка */
+}
+
+.headerLink {
+    color: #000;
+    transition: 300ms; /* плавность для анимации */
+    text-decoration: none;
+}
+
+.headerLink:hover { /* hover - анимации при наведении */
+    color: #34547a;
+}
+
+
+
+/* GREETING */
+
+.greeting {
+    padding: 140px 0;
+    background: #EEEFF1;
+}
+
+.greetingWrapper {
+    gap: 130px; /* делает отступ для своих детишек */
+    display: flex;
+    align-items: center; /* выставляет элементы в центр по вертикали */
+}
+
+.greetingTitle {
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.greetingDescr {
+    font-size: 16px;
+    padding: 60px 0;
+    font-weight: 400;
+    color: #727272;
+    line-height: 164%;
+}
+
+.greetingBtn {
+    border: none;
+    color: #FFF;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 300ms;
+    padding: 20px 40px;
+    letter-spacing: 1.2px;
+    background: #34547a;
+}
+
+.greetingBtn:hover {
+    border-radius: 8px;
+}
+
+.greetingBtn:active {
+    border-radius: 0px;
+    transform: scale(0.9);
+}
+
+
+
+
+
+/* About */
+
+.aboutWrapper {
+    padding: 100px 0;
+    text-align: center;
+}
+
+
+
+/* PROJECTS */
+
+.projects {
+    padding: 70px 0;
+    background: #34547a;
+}
+
+.projectsWrapper {
+    display: flex;
+    justify-content: space-around;
+}
+
+.projectsItem {
+    gap: 10px;
+    display: flex;
+    color: #FFF;
+    align-items: center;
+}
+
+/* SKILLS  */
+
+
+.skillsWrapper {
+    display: flex;
+    padding: 90px 0;
+    align-items: center;
+}
+
+.skillsLeft {
+    width: 48%;
+}
+
+.skillsRight {
+    width: 48%;
+}
+
+.skillsRight img {
+    width: 100%;
+}
+
+.skillsGrey {
+    height: 4px;
+    width: 350px;
+    background: #c4c4c4;
+}
+
+.skillsBlue {
+    width: 250px;
+    height: 4px;
+    background: #34547a
+}
+
+.skillsBar {
+    padding-bottom: 25px;
+}
+
+.skillsTitle {
+    padding-bottom: 50px;
+    font-size: 28px;
+}
+
+.skillsDescr {
+    color: #727272;
+    padding-bottom: 15px;
+}
+
+
+/* WORKS */
+
+
+.works {
+    padding: 80px 0;
+    background: #EEEFF1;
+}
+
+.worksWrapper {
+    gap: 30px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+
+/* GALLERY  */
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.galleryItem {
+    width: 25%;
+    height: 50vh;
+    background-size: cover;
+}
+
+.galleryView {
+    opacity: 0;
+    height: 100%;
+    display: flex;
+    transition: 300ms;
+    align-items: center;
+    background: #34537a83;
+    justify-content: center;
+}
+
+.galleryView:hover {
+    opacity: 1;
+}
+
+.sticker {
+    background-image: url(../images/sricker.png);
+}
+
+.laptop {
+    background-image: url(../images/laptop.png);
+}
+
+
+/*MICROSOFT*/
+
+
+.Microsoft{
+    padding:60px 0 ;
+}
+.MicrosoftWrapper{
+    display: flex;
+    justify-content: space-around;
+}
+.MicrosoftItems img{
+    width: 200px;
+}

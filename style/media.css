@@ -1,0 +1,40 @@
+@media (max-width: 420px) {
+  .container {
+    width: 95%;
+  }
+
+  .headerNav {
+    display: block;
+  }
+
+  .headerLogo {
+    display: flex;
+    padding-bottom: 40px;
+    justify-content: center;
+  }
+
+  .headerLinks {
+    align-items: center;
+    flex-direction: column;
+  }
+
+  /* greeting */
+
+  .greeting {
+    padding: 60px 0;
+  }
+
+  .greetingWrapper {
+    gap: 20px;
+    align-items: start;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .greetingInfo {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+  }
+}
